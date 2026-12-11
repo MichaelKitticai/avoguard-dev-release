@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "dev-5",
-  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-5/avoguard-dev-5.apk",
-  "notes": "Weekly Record step 1: match the Figma design system\n",
-  "changelog": "Weekly Record step 1: match the Figma design system\n"
+  "versionCode": 6,
+  "versionName": "dev-6",
+  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-6/avoguard-dev-6.apk",
+  "notes": "Weekly Record step 1: header, button text and button heights as in Figma\n",
+  "changelog": "Weekly Record step 1: header, button text and button heights as in Figma\n"
 }

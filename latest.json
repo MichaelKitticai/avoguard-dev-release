@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "dev-4",
-  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-4/avoguard-dev-4.apk",
-  "notes": "Dev build: purple app icon background so AvoGuard Dev stands out\n",
-  "changelog": "Dev build: purple app icon background so AvoGuard Dev stands out\n"
+  "versionCode": 5,
+  "versionName": "dev-5",
+  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-5/avoguard-dev-5.apk",
+  "notes": "Weekly Record step 1: match the Figma design system\n",
+  "changelog": "Weekly Record step 1: match the Figma design system\n"
 }

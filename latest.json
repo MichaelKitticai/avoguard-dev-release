@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "dev-3",
-  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-3/avoguard-dev-3.apk",
-  "notes": "Update dialog: keep install button on screen, show installed version\n",
-  "changelog": "Update dialog: keep install button on screen, show installed version\n"
+  "versionCode": 4,
+  "versionName": "dev-4",
+  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-4/avoguard-dev-4.apk",
+  "notes": "Dev build: purple app icon background so AvoGuard Dev stands out\n",
+  "changelog": "Dev build: purple app icon background so AvoGuard Dev stands out\n"
 }

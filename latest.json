@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "dev-2",
-  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-2/avoguard-dev-2.apk",
-  "notes": "Fix Back crash on steps 2, 3, 5, 6; keep remembered block on start\n\n- Steps 2, 3, 5, 6 crashed when Back was pressed before the yes/no question\n  was answered (getCheckedRadioButton() was null). Existing bug in the team app.\n- Step 1: the \"block not on this farm\" check ran on LiveData's empty start\n  value and wiped the remembered block. Only judge against the chosen farm.\n- Farm subtitle uses the same \"•\" separator in both code paths.\n\n\n",
-  "changelog": "Fix Back crash on steps 2, 3, 5, 6; keep remembered block on start\n\n- Steps 2, 3, 5, 6 crashed when Back was pressed before the yes/no question\n  was answered (getCheckedRadioButton() was null). Existing bug in the team app.\n- Step 1: the \"block not on this farm\" check ran on LiveData's empty start\n  value and wiped the remembered block. Only judge against the chosen farm.\n- Farm subtitle uses the same \"•\" separator in both code paths.\n\n\n"
+  "versionCode": 3,
+  "versionName": "dev-3",
+  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-3/avoguard-dev-3.apk",
+  "notes": "Update dialog: keep install button on screen, show installed version\n",
+  "changelog": "Update dialog: keep install button on screen, show installed version\n"
 }

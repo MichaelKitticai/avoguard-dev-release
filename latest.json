@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "dev-6",
-  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-6/avoguard-dev-6.apk",
-  "notes": "Weekly Record step 1: header, button text and button heights as in Figma\n",
-  "changelog": "Weekly Record step 1: header, button text and button heights as in Figma\n"
+  "versionCode": 7,
+  "versionName": "dev-7",
+  "apkUrl": "https://github.com/MichaelKitticai/avoguard-dev-release/releases/download/dev-7/avoguard-dev-7.apk",
+  "notes": "Weekly Record step 1: tree picker, step-by-step sections, saved variety per tree\n",
+  "changelog": "Weekly Record step 1: tree picker, step-by-step sections, saved variety per tree\n"
 }
